@@ -30,3 +30,11 @@ Calculer la moyenne de plusieurs notes et apprendre
 
 Java, Git et GitHub.
 
+
+
+\## Execution
+
+Avec Java 11 ou plus :
+
+java src/Main.java
+

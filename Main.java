@@ -8,6 +8,7 @@ public class Main {
             somme = somme + notes[i];
         }
 
-        System.out.println("Somme : " + somme);
+        double moyenne = somme / notes.length;
+	System.out.println("Moyenne : " + moyenne + "/20");
     }
 }

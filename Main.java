@@ -10,5 +10,10 @@ public class Main {
 
         double moyenne = somme / notes.length;
 	System.out.println("Moyenne : " + moyenne + "/20");
+	if (moyenne >= 10) {
+    System.out.println("Moyenne atteinte");
+} else {
+    System.out.println("Moyenne non atteinte");
+}
     }
 }
